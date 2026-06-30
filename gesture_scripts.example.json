@@ -1,0 +1,6 @@
+{
+  "gesture01": {
+    "enabled": false,
+    "script": "gesture01.ps1"
+  }
+}
